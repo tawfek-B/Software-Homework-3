@@ -79,12 +79,3 @@ curl -i -X DELETE http://localhost:8080/api/books/1
 # حذف كتاب غير موجود يعيد 404
 curl -i -X DELETE http://localhost:8080/api/books/999
 ```
-
-## CI
-
-الملف `.github/workflows/ci.yml` يعمل عند كل Push وينفّذ `mvn -B package`.
-
-## الصور المطلوبة
-
-- `screenshots/pipeline.png` — نجاح الـ Pipeline في GitHub Actions
-- `screenshots/docker.png` — التطبيق يعمل عبر Docker ويستجيب
